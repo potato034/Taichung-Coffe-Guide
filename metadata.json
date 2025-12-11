@@ -1,0 +1,5 @@
+{
+  "name": "Taichung Cafe Guide",
+  "description": "A curated list of coffee shops in Taichung City, utilizing Google Sheets as a database and Gemini AI for recommendations.",
+  "requestFramePermissions": []
+}

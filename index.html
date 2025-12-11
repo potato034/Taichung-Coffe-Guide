@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>台中咖啡廳指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- jQuery (DataTables 依賴) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    
+    <!-- DataTables CDN -->
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css" />
+    <script src="https://cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Noto Sans TC"', 'sans-serif'],
+            },
+            colors: {
+              coffee: {
+                50: '#fdf8f6',
+                100: '#f2e8e5',
+                200: '#eaddd7',
+                300: '#e0cec7',
+                400: '#d2bab0',
+                500: '#a0938e',
+                600: '#81746f',
+                700: '#635854',
+                800: '#463e3b',
+                900: '#2c2624',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- 自定義 DataTables 樣式以符合咖啡主題 -->
+    <style>
+      /* 調整表格控制項文字顏色 */
+      .dataTables_wrapper {
+        color: #635854; /* coffee-700 */
+        font-size: 0.9rem;
+        padding: 1rem 0;
+      }
+      
+      /* 修改分頁按鈕顏色 */
+      .dataTables_wrapper .dataTables_paginate .paginate_button.current, 
+      .dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+        background: #81746f !important; /* coffee-600 */
+        border-color: #81746f !important;
+        color: white !important;
+      }
+      .dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+        background: #e0cec7 !important; /* coffee-300 */
+        border-color: #e0cec7 !important;
+        color: #463e3b !important;
+      }
+
+      /* 表格標頭樣式 */
+      table.dataTable thead th {
+        border-bottom: 2px solid #e0cec7 !important;
+        color: #463e3b; /* coffee-800 */
+      }
+      
+      /* 表格線條 */
+      table.dataTable.no-footer {
+        border-bottom: 1px solid #e0cec7 !important;
+      }
+      
+      /* 搜尋框樣式 */
+      .dataTables_filter input {
+        border: 1px solid #d2bab0;
+        border-radius: 0.375rem;
+        padding: 0.25rem 0.5rem;
+        outline: none;
+      }
+      .dataTables_filter input:focus {
+        border-color: #81746f;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-coffee-50 text-coffee-900 min-h-screen">
+    <div id="root"></div>
+  </body>
+</html>
